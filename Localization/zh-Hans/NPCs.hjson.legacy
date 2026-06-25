@@ -1,0 +1,123 @@
+﻿# NPC/Boss 本地化
+
+# ====== 主线 Boss ======
+
+PrologueBoss:
+  DisplayName: 唐朝遗迹引子
+
+Rushou:
+  DisplayName: 金之祖巫·蓐收
+
+GouMang:
+  DisplayName: 木之祖巫·句芒
+
+ShouJiang:
+  DisplayName: 唐朝遗迹守将
+
+TianWu:
+  DisplayName: 风之祖巫·天吴
+
+QiangLiang:
+  DisplayName: 雷之祖巫·强良
+
+XiZi:
+  DisplayName: 电之祖巫·翕兹
+
+SheBiShi:
+  DisplayName: 雨疫之祖巫·奢比尸
+
+ZhuRong:
+  DisplayName: 火之祖巫·祝融
+
+GongGong:
+  DisplayName: 水之祖巫·共工
+
+XuanMing:
+  DisplayName: 冰之祖巫·玄冥
+
+HouTu:
+  DisplayName: 土之祖巫·后土
+
+ZhuJiuYin:
+  DisplayName: 时间之祖巫·烛九阴
+
+DiJiang:
+  DisplayName: 空间之祖巫·帝江
+
+WanXiangGuixu:
+  DisplayName: 万象归墟
+
+# ====== 镇守 Boss ======
+
+JiuTouChong:
+  DisplayName: 九头虫
+
+QingLong:
+  DisplayName: 四象·青龙
+
+BaiHu:
+  DisplayName: 四象·白虎
+
+ZhuQue:
+  DisplayName: 四象·朱雀
+
+XuanWu:
+  DisplayName: 四象·玄武
+
+XingTian:
+  DisplayName: 刑天
+
+# ====== 穿插 Boss ======
+
+YiShiOutpost:
+  DisplayName: 疫尸系前哨
+
+AltarGuardian:
+  DisplayName: 祭坛守卫
+
+RiftGuardian:
+  DisplayName: 裂隙守卫
+
+# ====== 事件小 Boss ======
+
+YiShiGeneral:
+  DisplayName: 疫尸将军
+
+ElementLordGold:
+  DisplayName: 元素领主·金
+
+ElementLordWood:
+  DisplayName: 元素领主·木
+
+ElementLordWater:
+  DisplayName: 元素领主·水
+
+ElementLordFire:
+  DisplayName: 元素领主·火
+
+ElementLordEarth:
+  DisplayName: 元素领主·土
+
+RiftGuardianChief:
+  DisplayName: 裂隙守卫长
+
+TimeShade:
+  DisplayName: 时之残像
+
+GuixuHarbinger:
+  DisplayName: 归墟先驱
+
+# ====== 新敌怪 ======
+
+VoidWalker:
+  DisplayName: 虚空行者
+
+TimeFragment:
+  DisplayName: 时之残片
+
+SealEscapee:
+  DisplayName: 封印逃逸物
+
+GuixuWhisperer:
+  DisplayName: 归墟低语者
+

@@ -1,0 +1,9 @@
+﻿{
+  "iteration": 2,
+  "phase": "implementation_complete",
+  "status": "completed",
+  "completed_gates": ["design_document_complete", "tileset_blocks", "tileset_walls", "tileset_furniture", "localization", "seal_core_enhanced", "modular_generator_rewritten", "boss_frame_updated"],
+  "stale_count": 0,
+  "summary": "唐朝遗迹 v2 实现完成。新增 12 种 tileset（4 方块 + 4 墙壁 + 4 家具），封印核心视觉强化（朱砂色地图标记+金色发光+呼吸粒子），TangRelicGenerator 完全重写为 10 个模块化 prefab 函数，本地化文件中英文完整，PrologueBoss 帧数更新为 4。验证标准更新为 13 项指标。"
+}
+

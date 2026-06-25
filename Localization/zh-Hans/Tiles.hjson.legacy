@@ -1,0 +1,26 @@
+﻿# 方块本地化
+
+TangBrick:
+  DisplayName: 唐风砖
+  MapEntry: 唐风砖
+
+TangBrickWall:
+  DisplayName: 唐风砖墙
+
+TangPillar:
+  DisplayName: 唐风柱
+
+TangLantern:
+  DisplayName: 唐风灯
+
+TangSealCore:
+  DisplayName: 封印核心
+  MapEntry: 封印核心
+
+SealRune:
+  DisplayName: 封印符文
+
+AncientCrackedBrick:
+  DisplayName: 古裂砖
+  MapEntry: 古裂砖
+

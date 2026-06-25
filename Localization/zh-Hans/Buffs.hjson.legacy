@@ -1,0 +1,61 @@
+﻿# Buff/Debuff 本地化
+# 当前为骨架，具体 Buff 在技能和法宝实现时补充
+
+# ====== 金系 ======
+
+ArmorBreak:
+  DisplayName: 碎甲
+  Description: 防御降低
+
+GoldEdge:
+  DisplayName: 金锋
+  Description: 下次攻击伤害提升
+
+# ====== 木系 ======
+
+VineBind:
+  DisplayName: 藤蔓缠绕
+  Description: 无法移动
+
+PoisonMist:
+  DisplayName: 毒雾
+  Description: 持续受到伤害
+
+# ====== 火系 ======
+
+Burning:
+  DisplayName: 灼烧
+  Description: 持续受到火焰伤害
+
+# ====== 冰系 ======
+
+FrostSlow:
+  DisplayName: 霜寒
+  Description: 移动速度降低
+
+Frozen:
+  DisplayName: 冻结
+  Description: 无法行动
+
+# ====== 雷/电系 ======
+
+Paralyzed:
+  DisplayName: 麻痹
+  Description: 短时间内无法攻击
+
+# ====== 时间系 ======
+
+TimeSlow:
+  DisplayName: 时间减速
+  Description: 移动和攻击速度降低
+
+# ====== 终局 ======
+
+VoidCorrosion:
+  DisplayName: 虚空侵蚀
+  Description: 防御持续降低
+
+Invincible:
+  DisplayName: 归墟庇护
+  Description: 免疫所有伤害
+

@@ -1,0 +1,4 @@
+﻿displayName = ZuwuLegacy
+author = ZuwuLegacyTeam
+version = 0.1.0
+

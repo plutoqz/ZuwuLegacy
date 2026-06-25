@@ -1,0 +1,89 @@
+Projectiles.SealShardProjectile.DisplayName: 封印碎片弹幕
+NPCs.PrologueBoss.DisplayName: 唐朝遗迹引子
+
+Items: {
+	SealFragment: {
+		Tooltip: 从古代封印核心中崩裂的碎片，承载着被压制的力量
+		DisplayName: 封印残片
+	}
+
+	RelicPrologueMask: {
+		Tooltip: ""
+		DisplayName: 遗迹引子面具
+	}
+
+	TangBrickItem: {
+		DisplayName: 唐风砖
+		Tooltip: ""
+	}
+}
+
+Tiles: {
+	CrackedTangBrick: {
+		DisplayName: 裂纹唐宫砖
+		MapEntry: 裂纹唐宫砖
+	}
+
+	GoldVeinBrick: {
+		DisplayName: 金纹地砖
+		MapEntry: 金纹地砖
+	}
+
+	TangPillar: {
+		DisplayName: 唐风柱
+		MapEntry: 唐风柱
+	}
+
+	SealRuneTile: {
+		DisplayName: 封印符文砖
+		MapEntry: 封印符文砖
+	}
+
+	TangLantern: {
+		DisplayName: 唐风灯
+		MapEntry: 唐风灯
+	}
+
+	DeadVine: {
+		DisplayName: 枯藤
+		MapEntry: 枯藤
+	}
+
+	WeedTuft: {
+		DisplayName: 杂草丛
+		MapEntry: 杂草丛
+	}
+
+	RubblePile: {
+		DisplayName: 碎石堆
+		MapEntry: 碎石堆
+	}
+}
+
+Walls: {
+	TangBrickWall: {
+		DisplayName: 唐宫墙
+		MapEntry: 唐宫墙
+	}
+
+	MuralWall: {
+		DisplayName: 残破壁画墙
+		MapEntry: 残破壁画墙
+	}
+
+	SealRuneWall: {
+		DisplayName: 封印纹墙
+		MapEntry: 封印纹墙
+	}
+
+	CrackedStoneWall: {
+		DisplayName: 裂石墙
+		MapEntry: 裂石墙
+	}
+}
+
+Misc: {
+	SealCoreBreak.Text: 封印核心碎裂了！一股被压抑的力量正在苏醒……
+	PrologueBossSpawn.Text: 遗迹引子已挣脱封印！
+	PrologueBossDefeat.Text: 封印之力消散，遗迹引子被击败！
+}

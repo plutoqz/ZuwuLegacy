@@ -1,0 +1,89 @@
+Projectiles.SealShardProjectile.DisplayName: Seal Shard Projectile
+NPCs.PrologueBoss.DisplayName: Tang Relic Prologue
+
+Items: {
+	SealFragment: {
+		Tooltip: A fragment shattered from an ancient seal core, carrying suppressed power
+		DisplayName: Seal Fragment
+	}
+
+	RelicPrologueMask: {
+		Tooltip: ""
+		DisplayName: Relic Prologue Mask
+	}
+
+	TangBrickItem: {
+		DisplayName: Tang Brick
+		Tooltip: ""
+	}
+}
+
+Tiles: {
+	CrackedTangBrick: {
+		DisplayName: Cracked Tang Brick
+		MapEntry: Cracked Tang Brick
+	}
+
+	GoldVeinBrick: {
+		DisplayName: Gold-Veined Brick
+		MapEntry: Gold-Veined Brick
+	}
+
+	TangPillar: {
+		DisplayName: Tang Pillar
+		MapEntry: Tang Pillar
+	}
+
+	SealRuneTile: {
+		DisplayName: Seal Rune Tile
+		MapEntry: Seal Rune Tile
+	}
+
+	TangLantern: {
+		DisplayName: Tang Lantern
+		MapEntry: Tang Lantern
+	}
+
+	DeadVine: {
+		DisplayName: Dead Vine
+		MapEntry: Dead Vine
+	}
+
+	WeedTuft: {
+		DisplayName: Weed Tuft
+		MapEntry: Weed Tuft
+	}
+
+	RubblePile: {
+		DisplayName: Rubble Pile
+		MapEntry: Rubble Pile
+	}
+}
+
+Walls: {
+	TangBrickWall: {
+		DisplayName: Tang Brick Wall
+		MapEntry: Tang Brick Wall
+	}
+
+	MuralWall: {
+		DisplayName: Broken Mural Wall
+		MapEntry: Broken Mural Wall
+	}
+
+	SealRuneWall: {
+		DisplayName: Seal Rune Wall
+		MapEntry: Seal Rune Wall
+	}
+
+	CrackedStoneWall: {
+		DisplayName: Cracked Stone Wall
+		MapEntry: Cracked Stone Wall
+	}
+}
+
+Misc: {
+	SealCoreBreak.Text: The seal core shatters! An ancient force stirs...
+	PrologueBossSpawn.Text: The Relic Prologue has broken free!
+	PrologueBossDefeat.Text: The seal's power fades. The Relic Prologue is defeated!
+}

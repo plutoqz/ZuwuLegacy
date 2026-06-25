@@ -1,0 +1,300 @@
+{
+  "run": {
+    "name": "prehardmode-items-gen001",
+    "generatedAt": "2026-06-24T09:36:12.574Z",
+    "outputDir": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001",
+    "images": [
+      {
+        "assetId": "RushouGold",
+        "displayName": "RushouGold",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\RushouGold\\RushouGold_v01.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/RushouGold.png"
+      },
+      {
+        "assetId": "RushouGold",
+        "displayName": "RushouGold",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\RushouGold\\RushouGold_v02.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/RushouGold.png"
+      },
+      {
+        "assetId": "RushouCore",
+        "displayName": "RushouCore",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\RushouCore\\RushouCore_v01.png",
+        "width": 20,
+        "height": 20,
+        "source": "llm-json",
+        "targetPath": "Content/Items/RushouCore.png"
+      },
+      {
+        "assetId": "RushouCore",
+        "displayName": "RushouCore",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\RushouCore\\RushouCore_v02.png",
+        "width": 20,
+        "height": 20,
+        "source": "llm-json",
+        "targetPath": "Content/Items/RushouCore.png"
+      },
+      {
+        "assetId": "GouMangSprout",
+        "displayName": "GouMangSprout",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GouMangSprout\\GouMangSprout_v01.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GouMangSprout.png"
+      },
+      {
+        "assetId": "GouMangSprout",
+        "displayName": "GouMangSprout",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GouMangSprout\\GouMangSprout_v02.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GouMangSprout.png"
+      },
+      {
+        "assetId": "GouMangCore",
+        "displayName": "GouMangCore",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GouMangCore\\GouMangCore_v01.png",
+        "width": 20,
+        "height": 20,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GouMangCore.png"
+      },
+      {
+        "assetId": "GouMangCore",
+        "displayName": "GouMangCore",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GouMangCore\\GouMangCore_v02.png",
+        "width": 20,
+        "height": 20,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GouMangCore.png"
+      },
+      {
+        "assetId": "ShouJiangSeal",
+        "displayName": "ShouJiangSeal",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\ShouJiangSeal\\ShouJiangSeal_v01.png",
+        "width": 18,
+        "height": 18,
+        "source": "llm-json",
+        "targetPath": "Content/Items/ShouJiangSeal.png"
+      },
+      {
+        "assetId": "ShouJiangSeal",
+        "displayName": "ShouJiangSeal",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\ShouJiangSeal\\ShouJiangSeal_v02.png",
+        "width": 18,
+        "height": 18,
+        "source": "llm-json",
+        "targetPath": "Content/Items/ShouJiangSeal.png"
+      },
+      {
+        "assetId": "ShouJiangBlade",
+        "displayName": "ShouJiangBlade",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\ShouJiangBlade\\ShouJiangBlade_v01.png",
+        "width": 34,
+        "height": 34,
+        "source": "llm-json",
+        "targetPath": "Content/Items/ShouJiangBlade.png"
+      },
+      {
+        "assetId": "ShouJiangBlade",
+        "displayName": "ShouJiangBlade",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\ShouJiangBlade\\ShouJiangBlade_v02.png",
+        "width": 34,
+        "height": 34,
+        "source": "llm-json",
+        "targetPath": "Content/Items/ShouJiangBlade.png"
+      },
+      {
+        "assetId": "XuanJinOre_Tile",
+        "displayName": "XuanJinOre_Tile",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\XuanJinOre_Tile\\XuanJinOre_Tile_v01.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Tiles/XuanJinOre.png"
+      },
+      {
+        "assetId": "XuanJinOre_Tile",
+        "displayName": "XuanJinOre_Tile",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\XuanJinOre_Tile\\XuanJinOre_Tile_v02.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Tiles/XuanJinOre.png"
+      },
+      {
+        "assetId": "XuanJinBar",
+        "displayName": "XuanJinBar",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\XuanJinBar\\XuanJinBar_v01.png",
+        "width": 20,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/XuanJinBar.png"
+      },
+      {
+        "assetId": "XuanJinBar",
+        "displayName": "XuanJinBar",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\XuanJinBar\\XuanJinBar_v02.png",
+        "width": 20,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/XuanJinBar.png"
+      },
+      {
+        "assetId": "GuMuCrystal_Tile",
+        "displayName": "GuMuCrystal_Tile",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GuMuCrystal_Tile\\GuMuCrystal_Tile_v01.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Tiles/GuMuCrystal.png"
+      },
+      {
+        "assetId": "GuMuCrystal_Tile",
+        "displayName": "GuMuCrystal_Tile",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GuMuCrystal_Tile\\GuMuCrystal_Tile_v02.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Tiles/GuMuCrystal.png"
+      },
+      {
+        "assetId": "GuMuBar",
+        "displayName": "GuMuBar",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GuMuBar\\GuMuBar_v01.png",
+        "width": 20,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GuMuBar.png"
+      },
+      {
+        "assetId": "GuMuBar",
+        "displayName": "GuMuBar",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GuMuBar\\GuMuBar_v02.png",
+        "width": 20,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GuMuBar.png"
+      },
+      {
+        "assetId": "XuanJinSword",
+        "displayName": "XuanJinSword",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\XuanJinSword\\XuanJinSword_v01.png",
+        "width": 34,
+        "height": 34,
+        "source": "llm-json",
+        "targetPath": "Content/Items/XuanJinSword.png"
+      },
+      {
+        "assetId": "XuanJinSword",
+        "displayName": "XuanJinSword",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\XuanJinSword\\XuanJinSword_v02.png",
+        "width": 34,
+        "height": 34,
+        "source": "llm-json",
+        "targetPath": "Content/Items/XuanJinSword.png"
+      },
+      {
+        "assetId": "XuanJinBow",
+        "displayName": "XuanJinBow",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\XuanJinBow\\XuanJinBow_v01.png",
+        "width": 28,
+        "height": 52,
+        "source": "llm-json",
+        "targetPath": "Content/Items/XuanJinBow.png"
+      },
+      {
+        "assetId": "XuanJinBow",
+        "displayName": "XuanJinBow",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\XuanJinBow\\XuanJinBow_v02.png",
+        "width": 28,
+        "height": 52,
+        "source": "llm-json",
+        "targetPath": "Content/Items/XuanJinBow.png"
+      },
+      {
+        "assetId": "XuanJinStaff",
+        "displayName": "XuanJinStaff",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\XuanJinStaff\\XuanJinStaff_v01.png",
+        "width": 28,
+        "height": 34,
+        "source": "llm-json",
+        "targetPath": "Content/Items/XuanJinStaff.png"
+      },
+      {
+        "assetId": "XuanJinStaff",
+        "displayName": "XuanJinStaff",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\XuanJinStaff\\XuanJinStaff_v02.png",
+        "width": 28,
+        "height": 34,
+        "source": "llm-json",
+        "targetPath": "Content/Items/XuanJinStaff.png"
+      },
+      {
+        "assetId": "GuMuSword",
+        "displayName": "GuMuSword",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GuMuSword\\GuMuSword_v01.png",
+        "width": 34,
+        "height": 34,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GuMuSword.png"
+      },
+      {
+        "assetId": "GuMuSword",
+        "displayName": "GuMuSword",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GuMuSword\\GuMuSword_v02.png",
+        "width": 34,
+        "height": 34,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GuMuSword.png"
+      },
+      {
+        "assetId": "GuMuBow",
+        "displayName": "GuMuBow",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GuMuBow\\GuMuBow_v01.png",
+        "width": 28,
+        "height": 52,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GuMuBow.png"
+      },
+      {
+        "assetId": "GuMuBow",
+        "displayName": "GuMuBow",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GuMuBow\\GuMuBow_v02.png",
+        "width": 28,
+        "height": 52,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GuMuBow.png"
+      },
+      {
+        "assetId": "GuMuStaff",
+        "displayName": "GuMuStaff",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GuMuStaff\\GuMuStaff_v01.png",
+        "width": 28,
+        "height": 34,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GuMuStaff.png"
+      },
+      {
+        "assetId": "GuMuStaff",
+        "displayName": "GuMuStaff",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\gen001\\GuMuStaff\\GuMuStaff_v02.png",
+        "width": 28,
+        "height": 34,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GuMuStaff.png"
+      }
+    ]
+  },
+  "inputFile": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\raw\\gen001-fixed.json",
+  "manifestFile": "E:\\code\\ZuwuLegacy\\tools\\artgen\\manifests\\prehardmode_items.json",
+  "errors": []
+}

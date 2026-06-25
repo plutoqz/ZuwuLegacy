@@ -1,0 +1,149 @@
+{
+  "run": {
+    "name": "prehardmode-items-gen001",
+    "generatedAt": "2026-06-24T09:13:45.675Z",
+    "outputDir": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001",
+    "images": [
+      {
+        "assetId": "RushouGold",
+        "displayName": "RushouGold",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\RushouGold\\RushouGold_v01.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/RushouGold.png"
+      },
+      {
+        "assetId": "RushouGold",
+        "displayName": "RushouGold",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\RushouGold\\RushouGold_v02.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/RushouGold.png"
+      },
+      {
+        "assetId": "GouMangSprout",
+        "displayName": "GouMangSprout",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\GouMangSprout\\GouMangSprout_v01.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GouMangSprout.png"
+      },
+      {
+        "assetId": "GouMangSprout",
+        "displayName": "GouMangSprout",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\GouMangSprout\\GouMangSprout_v02.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GouMangSprout.png"
+      },
+      {
+        "assetId": "GouMangCore",
+        "displayName": "GouMangCore",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\GouMangCore\\GouMangCore_v01.png",
+        "width": 20,
+        "height": 20,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GouMangCore.png"
+      },
+      {
+        "assetId": "XuanJinOre_Tile",
+        "displayName": "XuanJinOre_Tile",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\XuanJinOre_Tile\\XuanJinOre_Tile_v01.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Tiles/XuanJinOre.png"
+      },
+      {
+        "assetId": "XuanJinOre_Tile",
+        "displayName": "XuanJinOre_Tile",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\XuanJinOre_Tile\\XuanJinOre_Tile_v02.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Tiles/XuanJinOre.png"
+      },
+      {
+        "assetId": "XuanJinBar",
+        "displayName": "XuanJinBar",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\XuanJinBar\\XuanJinBar_v01.png",
+        "width": 20,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/XuanJinBar.png"
+      },
+      {
+        "assetId": "XuanJinBar",
+        "displayName": "XuanJinBar",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\XuanJinBar\\XuanJinBar_v02.png",
+        "width": 20,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/XuanJinBar.png"
+      },
+      {
+        "assetId": "GuMuCrystal_Tile",
+        "displayName": "GuMuCrystal_Tile",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\GuMuCrystal_Tile\\GuMuCrystal_Tile_v01.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Tiles/GuMuCrystal.png"
+      },
+      {
+        "assetId": "GuMuCrystal_Tile",
+        "displayName": "GuMuCrystal_Tile",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\GuMuCrystal_Tile\\GuMuCrystal_Tile_v02.png",
+        "width": 16,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Tiles/GuMuCrystal.png"
+      },
+      {
+        "assetId": "GuMuBar",
+        "displayName": "GuMuBar",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\GuMuBar\\GuMuBar_v01.png",
+        "width": 20,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GuMuBar.png"
+      },
+      {
+        "assetId": "GuMuBar",
+        "displayName": "GuMuBar",
+        "file": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\tang-relic-tileset\\gen001\\GuMuBar\\GuMuBar_v02.png",
+        "width": 20,
+        "height": 16,
+        "source": "llm-json",
+        "targetPath": "Content/Items/GuMuBar.png"
+      }
+    ]
+  },
+  "inputFile": "E:\\code\\ZuwuLegacy\\Assets\\Source\\Concepts\\llm-pixels\\prehardmode-items\\raw\\gen001-output.json",
+  "manifestFile": "E:\\code\\ZuwuLegacy\\tools\\artgen\\manifests\\tang_relic_llm_pixels.json",
+  "errors": [
+    "RushouCore validation failed:\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"9\" in row 7\n- Unknown palette key \"9\" in row 7\n- Unknown palette key \"9\" in row 7\n- Unknown palette key \"9\" in row 7\n- Unknown palette key \"9\" in row 7\n- Unknown palette key \"9\" in row 8\n- Unknown palette key \"9\" in row 8\n- Unknown palette key \"9\" in row 8",
+    "RushouCore validation failed:\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"9\" in row 6",
+    "GouMangCore validation failed:\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"9\" in row 6",
+    "ShouJiangSeal validation failed:\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 3\n- Unknown palette key \"8\" in row 3\n- Unknown palette key \"8\" in row 4\n- Unknown palette key \"8\" in row 4\n- Unknown palette key \"8\" in row 5\n- Unknown palette key \"8\" in row 6\n- Unknown palette key \"a\" in row 6\n- Unknown palette key \"8\" in row 7\n- Unknown palette key \"a\" in row 7\n- Unknown palette key \"a\" in row 7\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 10\n- Unknown palette key \"8\" in row 10\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11",
+    "ShouJiangSeal validation failed:\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 2\n- Unknown palette key \"8\" in row 3\n- Unknown palette key \"8\" in row 3\n- Unknown palette key \"8\" in row 4\n- Unknown palette key \"8\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"8\" in row 6\n- Unknown palette key \"a\" in row 6\n- Unknown palette key \"a\" in row 6\n- Unknown palette key \"8\" in row 7\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 9",
+    "ShouJiangBlade validation failed:\n- Row 1 expected width 34, got 33\n- Row 2 expected width 34, got 33\n- Row 3 expected width 34, got 33\n- Row 4 expected width 34, got 33\n- Row 5 expected width 34, got 33\n- Row 6 expected width 34, got 33\n- Row 7 expected width 34, got 33\n- Row 8 expected width 34, got 33\n- Row 9 expected width 34, got 33\n- Row 10 expected width 34, got 33\n- Row 11 expected width 34, got 33\n- Row 12 expected width 34, got 33\n- Row 13 expected width 34, got 33\n- Row 14 expected width 34, got 33\n- Row 15 expected width 34, got 33\n- Row 16 expected width 34, got 33\n- Row 17 expected width 34, got 33\n- Row 18 expected width 34, got 33\n- Row 19 expected width 34, got 33\n- Row 20 expected width 34, got 33\n- Row 21 expected width 34, got 33\n- Row 22 expected width 34, got 33\n- Row 23 expected width 34, got 33\n- Row 24 expected width 34, got 33\n- Row 25 expected width 34, got 33\n- Row 26 expected width 34, got 33",
+    "ShouJiangBlade validation failed:\n- Row 1 expected width 34, got 33\n- Row 2 expected width 34, got 33\n- Row 3 expected width 34, got 33\n- Row 4 expected width 34, got 33\n- Row 5 expected width 34, got 33\n- Row 6 expected width 34, got 33\n- Row 7 expected width 34, got 33\n- Row 8 expected width 34, got 33\n- Row 9 expected width 34, got 33\n- Row 10 expected width 34, got 33\n- Row 11 expected width 34, got 33\n- Row 12 expected width 34, got 33\n- Row 13 expected width 34, got 33\n- Row 14 expected width 34, got 33\n- Row 15 expected width 34, got 33\n- Row 16 expected width 34, got 33\n- Row 17 expected width 34, got 33\n- Row 18 expected width 34, got 33\n- Row 19 expected width 34, got 33\n- Row 20 expected width 34, got 33\n- Row 21 expected width 34, got 33\n- Row 22 expected width 34, got 33\n- Row 23 expected width 34, got 33\n- Row 24 expected width 34, got 33\n- Row 25 expected width 34, got 33\n- Row 26 expected width 34, got 33",
+    "XuanJinSword validation failed:\n- Row 4 expected width 34, got 33\n- Row 5 expected width 34, got 33\n- Row 6 expected width 34, got 33\n- Row 7 expected width 34, got 33\n- Row 8 expected width 34, got 33\n- Row 9 expected width 34, got 33\n- Row 10 expected width 34, got 33\n- Row 11 expected width 34, got 33\n- Row 12 expected width 34, got 33\n- Row 13 expected width 34, got 33\n- Row 14 expected width 34, got 33\n- Row 15 expected width 34, got 33\n- Row 16 expected width 34, got 33\n- Row 17 expected width 34, got 33\n- Row 18 expected width 34, got 32\n- Row 19 expected width 34, got 32\n- Row 20 expected width 34, got 32\n- Row 21 expected width 34, got 32\n- Row 22 expected width 34, got 32\n- Row 23 expected width 34, got 32\n- Row 24 expected width 34, got 32\n- Row 25 expected width 34, got 32\n- Row 26 expected width 34, got 32\n- Row 27 expected width 34, got 32",
+    "XuanJinSword validation failed:\n- Row 4 expected width 34, got 33\n- Row 5 expected width 34, got 33\n- Row 6 expected width 34, got 33\n- Row 7 expected width 34, got 33\n- Row 8 expected width 34, got 33\n- Row 9 expected width 34, got 33\n- Row 10 expected width 34, got 33\n- Row 11 expected width 34, got 33\n- Row 12 expected width 34, got 33\n- Row 13 expected width 34, got 33\n- Row 14 expected width 34, got 33\n- Row 15 expected width 34, got 33\n- Row 16 expected width 34, got 33\n- Row 17 expected width 34, got 33\n- Row 18 expected width 34, got 33\n- Row 19 expected width 34, got 33\n- Row 20 expected width 34, got 32\n- Row 21 expected width 34, got 32\n- Row 22 expected width 34, got 32\n- Row 23 expected width 34, got 32\n- Row 24 expected width 34, got 32\n- Row 25 expected width 34, got 32",
+    "XuanJinBow validation failed:\n- Unknown palette key \"8\" in row 32\n- Unknown palette key \"8\" in row 32\n- Unknown palette key \"8\" in row 33\n- Unknown palette key \"8\" in row 33\n- Unknown palette key \"8\" in row 34\n- Unknown palette key \"8\" in row 34\n- Unknown palette key \"8\" in row 35\n- Unknown palette key \"8\" in row 35\n- Unknown palette key \"8\" in row 36\n- Unknown palette key \"8\" in row 36\n- Unknown palette key \"8\" in row 37\n- Unknown palette key \"8\" in row 37\n- Unknown palette key \"8\" in row 38\n- Unknown palette key \"8\" in row 38",
+    "XuanJinBow validation failed:\n- Unknown palette key \"8\" in row 32\n- Unknown palette key \"8\" in row 32\n- Unknown palette key \"8\" in row 33\n- Unknown palette key \"8\" in row 33\n- Unknown palette key \"8\" in row 34\n- Unknown palette key \"8\" in row 34\n- Unknown palette key \"8\" in row 35\n- Unknown palette key \"8\" in row 35\n- Unknown palette key \"8\" in row 35\n- Unknown palette key \"8\" in row 36\n- Unknown palette key \"8\" in row 36\n- Unknown palette key \"8\" in row 36\n- Unknown palette key \"8\" in row 37\n- Unknown palette key \"8\" in row 37\n- Unknown palette key \"8\" in row 37",
+    "XuanJinStaff validation failed:\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"8\" in row 7\n- Unknown palette key \"8\" in row 7\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 10\n- Unknown palette key \"8\" in row 10\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 12\n- Unknown palette key \"8\" in row 12\n- Unknown palette key \"8\" in row 13\n- Unknown palette key \"8\" in row 13\n- Unknown palette key \"8\" in row 14\n- Unknown palette key \"8\" in row 14\n- Unknown palette key \"8\" in row 15\n- Unknown palette key \"8\" in row 15\n- Unknown palette key \"8\" in row 16\n- Unknown palette key \"8\" in row 16\n- Unknown palette key \"8\" in row 17\n- Unknown palette key \"8\" in row 17\n- Unknown palette key \"8\" in row 18\n- Unknown palette key \"8\" in row 18\n- Unknown palette key \"8\" in row 19\n- Unknown palette key \"8\" in row 19\n- Unknown palette key \"8\" in row 20\n- Unknown palette key \"8\" in row 20\n- Unknown palette key \"8\" in row 21\n- Unknown palette key \"8\" in row 21\n- Unknown palette key \"8\" in row 22\n- Unknown palette key \"8\" in row 22\n- Unknown palette key \"8\" in row 23\n- Unknown palette key \"8\" in row 23\n- Unknown palette key \"8\" in row 24\n- Unknown palette key \"8\" in row 24\n- Unknown palette key \"8\" in row 25\n- Unknown palette key \"8\" in row 25",
+    "XuanJinStaff validation failed:\n- Unknown palette key \"9\" in row 3\n- Unknown palette key \"a\" in row 3\n- Unknown palette key \"a\" in row 3\n- Unknown palette key \"9\" in row 3\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"a\" in row 6\n- Unknown palette key \"a\" in row 6\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 10\n- Unknown palette key \"8\" in row 10\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 12\n- Unknown palette key \"8\" in row 12\n- Unknown palette key \"8\" in row 13\n- Unknown palette key \"8\" in row 13\n- Unknown palette key \"8\" in row 14\n- Unknown palette key \"8\" in row 14\n- Unknown palette key \"8\" in row 15\n- Unknown palette key \"8\" in row 15\n- Unknown palette key \"8\" in row 16\n- Unknown palette key \"8\" in row 16\n- Unknown palette key \"8\" in row 17\n- Unknown palette key \"8\" in row 17\n- Unknown palette key \"8\" in row 18\n- Unknown palette key \"8\" in row 18\n- Unknown palette key \"8\" in row 19\n- Unknown palette key \"8\" in row 19\n- Unknown palette key \"8\" in row 20\n- Unknown palette key \"8\" in row 20\n- Unknown palette key \"8\" in row 21\n- Unknown palette key \"8\" in row 21\n- Unknown palette key \"8\" in row 22\n- Unknown palette key \"8\" in row 22\n- Unknown palette key \"8\" in row 23\n- Unknown palette key \"8\" in row 23\n- Unknown palette key \"8\" in row 24\n- Unknown palette key \"8\" in row 24",
+    "GuMuSword validation failed:\n- Row 4 expected width 34, got 33\n- Row 5 expected width 34, got 33\n- Row 6 expected width 34, got 33\n- Row 7 expected width 34, got 33\n- Row 8 expected width 34, got 33\n- Row 9 expected width 34, got 33\n- Row 10 expected width 34, got 33\n- Row 11 expected width 34, got 33\n- Row 12 expected width 34, got 33\n- Row 13 expected width 34, got 33\n- Row 14 expected width 34, got 33\n- Row 15 expected width 34, got 33\n- Row 16 expected width 34, got 33\n- Row 17 expected width 34, got 33\n- Row 18 expected width 34, got 32\n- Row 19 expected width 34, got 32\n- Row 20 expected width 34, got 32\n- Row 21 expected width 34, got 32\n- Row 22 expected width 34, got 32\n- Row 23 expected width 34, got 32\n- Row 24 expected width 34, got 32\n- Row 25 expected width 34, got 32\n- Row 26 expected width 34, got 32\n- Row 27 expected width 34, got 32",
+    "GuMuSword validation failed:\n- Row 4 expected width 34, got 33\n- Row 5 expected width 34, got 33\n- Row 6 expected width 34, got 33\n- Row 7 expected width 34, got 33\n- Row 8 expected width 34, got 33\n- Row 9 expected width 34, got 33\n- Row 10 expected width 34, got 33\n- Row 11 expected width 34, got 33\n- Row 12 expected width 34, got 33\n- Row 13 expected width 34, got 33\n- Row 14 expected width 34, got 33\n- Row 15 expected width 34, got 33\n- Row 16 expected width 34, got 33\n- Row 17 expected width 34, got 33\n- Row 18 expected width 34, got 33\n- Row 19 expected width 34, got 33\n- Row 20 expected width 34, got 32\n- Row 21 expected width 34, got 32\n- Row 22 expected width 34, got 32\n- Row 23 expected width 34, got 32\n- Row 24 expected width 34, got 32\n- Row 25 expected width 34, got 32",
+    "GuMuBow validation failed:\n- Unknown palette key \"8\" in row 32\n- Unknown palette key \"8\" in row 32\n- Unknown palette key \"8\" in row 33\n- Unknown palette key \"8\" in row 33\n- Unknown palette key \"8\" in row 34\n- Unknown palette key \"8\" in row 34\n- Unknown palette key \"8\" in row 35\n- Unknown palette key \"8\" in row 35\n- Unknown palette key \"8\" in row 36\n- Unknown palette key \"8\" in row 36\n- Unknown palette key \"8\" in row 37\n- Unknown palette key \"8\" in row 37\n- Unknown palette key \"8\" in row 38\n- Unknown palette key \"8\" in row 38",
+    "GuMuBow validation failed:\n- Unknown palette key \"8\" in row 32\n- Unknown palette key \"8\" in row 32\n- Unknown palette key \"8\" in row 33\n- Unknown palette key \"8\" in row 33\n- Unknown palette key \"8\" in row 34\n- Unknown palette key \"8\" in row 34\n- Unknown palette key \"8\" in row 35\n- Unknown palette key \"8\" in row 35\n- Unknown palette key \"8\" in row 35\n- Unknown palette key \"8\" in row 36\n- Unknown palette key \"8\" in row 36\n- Unknown palette key \"8\" in row 36\n- Unknown palette key \"8\" in row 37\n- Unknown palette key \"8\" in row 37\n- Unknown palette key \"8\" in row 37",
+    "GuMuStaff validation failed:\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"8\" in row 7\n- Unknown palette key \"8\" in row 7\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 10\n- Unknown palette key \"8\" in row 10\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 12\n- Unknown palette key \"8\" in row 12\n- Unknown palette key \"8\" in row 13\n- Unknown palette key \"8\" in row 13\n- Unknown palette key \"8\" in row 14\n- Unknown palette key \"8\" in row 14\n- Unknown palette key \"8\" in row 15\n- Unknown palette key \"8\" in row 15\n- Unknown palette key \"8\" in row 16\n- Unknown palette key \"8\" in row 16\n- Unknown palette key \"8\" in row 17\n- Unknown palette key \"8\" in row 17\n- Unknown palette key \"8\" in row 18\n- Unknown palette key \"8\" in row 18\n- Unknown palette key \"8\" in row 19\n- Unknown palette key \"8\" in row 19\n- Unknown palette key \"8\" in row 20\n- Unknown palette key \"8\" in row 20\n- Unknown palette key \"8\" in row 21\n- Unknown palette key \"8\" in row 21\n- Unknown palette key \"8\" in row 22\n- Unknown palette key \"8\" in row 22\n- Unknown palette key \"8\" in row 23\n- Unknown palette key \"8\" in row 23\n- Unknown palette key \"8\" in row 24\n- Unknown palette key \"8\" in row 24\n- Unknown palette key \"8\" in row 25\n- Unknown palette key \"8\" in row 25",
+    "GuMuStaff validation failed:\n- Unknown palette key \"9\" in row 3\n- Unknown palette key \"a\" in row 3\n- Unknown palette key \"a\" in row 3\n- Unknown palette key \"9\" in row 3\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"a\" in row 4\n- Unknown palette key \"9\" in row 4\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"a\" in row 5\n- Unknown palette key \"9\" in row 5\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"a\" in row 6\n- Unknown palette key \"a\" in row 6\n- Unknown palette key \"9\" in row 6\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 8\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 9\n- Unknown palette key \"8\" in row 10\n- Unknown palette key \"8\" in row 10\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 11\n- Unknown palette key \"8\" in row 12\n- Unknown palette key \"8\" in row 12\n- Unknown palette key \"8\" in row 13\n- Unknown palette key \"8\" in row 13\n- Unknown palette key \"8\" in row 14\n- Unknown palette key \"8\" in row 14\n- Unknown palette key \"8\" in row 15\n- Unknown palette key \"8\" in row 15\n- Unknown palette key \"8\" in row 16\n- Unknown palette key \"8\" in row 16\n- Unknown palette key \"8\" in row 17\n- Unknown palette key \"8\" in row 17\n- Unknown palette key \"8\" in row 18\n- Unknown palette key \"8\" in row 18\n- Unknown palette key \"8\" in row 19\n- Unknown palette key \"8\" in row 19\n- Unknown palette key \"8\" in row 20\n- Unknown palette key \"8\" in row 20\n- Unknown palette key \"8\" in row 21\n- Unknown palette key \"8\" in row 21\n- Unknown palette key \"8\" in row 22\n- Unknown palette key \"8\" in row 22\n- Unknown palette key \"8\" in row 23\n- Unknown palette key \"8\" in row 23\n- Unknown palette key \"8\" in row 24\n- Unknown palette key \"8\" in row 24"
+  ]
+}

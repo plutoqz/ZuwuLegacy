@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "name": "tang-relic-llm-pixels",
+  "variants": 4,
+  "outputRoot": "Assets/Source/Concepts/llm-pixels/tang-relic-tileset",
+  "palette": [
+    { "name": "dark_red", "rgb": [140, 45, 35], "use": "宫砖主色、柱底" },
+    { "name": "old_gold", "rgb": [180, 145, 55], "use": "金纹砖线、封印符文、灯" },
+    { "name": "gray_brown", "rgb": [85, 65, 45], "use": "普通砖墙、地面" },
+    { "name": "ink_green", "rgb": [35, 75, 30], "use": "藤蔓、苔痕" },
+    { "name": "deep_gray", "rgb": [55, 50, 50], "use": "裂砖、碎石" },
+    { "name": "ochre", "rgb": [160, 100, 40], "use": "柱身、台阶侧边" },
+    { "name": "cinnabar", "rgb": [195, 60, 40], "use": "封印核心、符文发光" },
+    { "name": "stone_blue", "rgb": [45, 85, 110], "use": "壁画底色" }
+  ],
+  "assets": [
+    {
+      "id": "TangBrick",
+      "displayName": "唐风砖",
+      "width": 16,
+      "height": 16,
+      "background": "opaque",
+      "targetPath": "Content/Tiles/TangBrick.png",
+      "paletteFocus": ["0", "1", "2", "5"],
+      "design": "损毁唐代宫砖；暗红与灰褐为主，少量旧金细裂纹；可作为 Terraria 固体方块平铺。"
+    },
+    {
+      "id": "CrackedTangBrick",
+      "displayName": "裂纹唐宫砖",
+      "width": 16,
+      "height": 16,
+      "background": "opaque",
+      "targetPath": "Content/Tiles/CrackedTangBrick.png",
+      "paletteFocus": ["0", "2", "4", "5"],
+      "design": "破损裂纹砖；深灰裂缝明显，但不要变成碎块堆；和 TangBrick 同系列。"
+    },
+    {
+      "id": "GoldVeinBrick",
+      "displayName": "金纹地砖",
+      "width": 16,
+      "height": 16,
+      "background": "opaque",
+      "targetPath": "Content/Tiles/GoldVeinBrick.png",
+      "paletteFocus": ["1", "2", "4", "5"],
+      "design": "主殿地砖；灰褐石板上有克制的旧金纹路，适合仪式平台。"
+    },
+    {
+      "id": "SealRuneTile",
+      "displayName": "封印符文砖",
+      "width": 16,
+      "height": 16,
+      "background": "opaque",
+      "targetPath": "Content/Tiles/SealRuneTile.png",
+      "paletteFocus": ["1", "2", "4", "6"],
+      "design": "带封印符文的地砖；中心或对角线有朱砂和旧金符号，要在 16x16 内可读。"
+    },
+    {
+      "id": "TangPillar",
+      "displayName": "唐风柱",
+      "width": 16,
+      "height": 16,
+      "background": "opaque",
+      "targetPath": "Content/Tiles/TangPillar.png",
+      "paletteFocus": ["0", "1", "4", "5"],
+      "design": "唐风柱身单格片段；赭石柱身、暗红漆带、少量旧金边线；垂直方向感强。"
+    },
+    {
+      "id": "TangSealCore",
+      "displayName": "封印核心",
+      "width": 32,
+      "height": 32,
+      "background": "transparent",
+      "targetPath": "Content/Tiles/TangSealCore.png",
+      "paletteFocus": ["1", "4", "6"],
+      "design": "2x2 封印核心；透明背景；中央朱砂发光核心，周围旧金环形符文和深灰石框。"
+    },
+    {
+      "id": "TangBrickWall",
+      "displayName": "唐宫墙",
+      "width": 16,
+      "height": 16,
+      "background": "opaque",
+      "targetPath": "Content/Tiles/Walls/TangBrickWall.png",
+      "paletteFocus": ["0", "2", "4", "5"],
+      "design": "背景墙；低对比唐宫砖墙，不能抢前景方块视觉。"
+    },
+    {
+      "id": "MuralWall",
+      "displayName": "残破壁画墙",
+      "width": 16,
+      "height": 16,
+      "background": "opaque",
+      "targetPath": "Content/Tiles/Walls/MuralWall.png",
+      "paletteFocus": ["1", "2", "4", "7"],
+      "design": "残破壁画墙；石青底色，旧金残线，墙体裂缝；背景墙低对比。"
+    },
+    {
+      "id": "SealRuneWall",
+      "displayName": "封印纹墙",
+      "width": 16,
+      "height": 16,
+      "background": "opaque",
+      "targetPath": "Content/Tiles/Walls/SealRuneWall.png",
+      "paletteFocus": ["1", "2", "4", "6"],
+      "design": "封印核心背后的背景墙；淡朱砂与旧金纹路，整体暗，符文不要过亮。"
+    },
+    {
+      "id": "CrackedStoneWall",
+      "displayName": "裂石墙",
+      "width": 16,
+      "height": 16,
+      "background": "opaque",
+      "targetPath": "Content/Tiles/Walls/CrackedStoneWall.png",
+      "paletteFocus": ["2", "3", "4", "5"],
+      "design": "坍塌区域裂石墙；深灰与灰褐为主，少量墨绿苔痕。"
+    },
+    {
+      "id": "TangLantern",
+      "displayName": "唐风灯",
+      "width": 16,
+      "height": 32,
+      "background": "transparent",
+      "targetPath": "Content/Tiles/Furniture/TangLantern.png",
+      "paletteFocus": ["0", "1", "4", "6"],
+      "design": "透明背景的吊灯；旧金框架、暗红灯身、朱砂暖光，轮廓清楚。"
+    },
+    {
+      "id": "DeadVine",
+      "displayName": "枯藤",
+      "width": 16,
+      "height": 32,
+      "background": "transparent",
+      "targetPath": "Content/Tiles/Furniture/DeadVine.png",
+      "paletteFocus": ["2", "3", "4"],
+      "design": "透明背景的垂落枯藤；线条稀疏，不要填满画布。"
+    },
+    {
+      "id": "WeedTuft",
+      "displayName": "杂草丛",
+      "width": 16,
+      "height": 16,
+      "background": "transparent",
+      "targetPath": "Content/Tiles/Furniture/WeedTuft.png",
+      "paletteFocus": ["2", "3", "4"],
+      "design": "透明背景的小杂草；从地面长出，底部重、上方尖。"
+    },
+    {
+      "id": "RubblePile",
+      "displayName": "碎石堆",
+      "width": 16,
+      "height": 16,
+      "background": "transparent",
+      "targetPath": "Content/Tiles/Furniture/RubblePile.png",
+      "paletteFocus": ["2", "4", "5"],
+      "design": "透明背景的小碎石堆；底部散落，轮廓不规则。"
+    }
+  ]
+}
+

@@ -1,0 +1,486 @@
+﻿# 物品本地化
+# 格式: Mods.ZuwuLegacy.ItemName.DisplayName/Tooltip
+
+# ====== Boss 掉落材料 ======
+
+SealFragment:
+  DisplayName: 封印残片
+  Tooltip: "古老封印崩落的碎片，蕴含着被压制的力量"
+
+RushouGold:
+  DisplayName: 蓐收之金
+  Tooltip: "金之祖巫的精华凝结，锐不可当"
+
+RushouCore:
+  DisplayName: 蓐收之核
+  Tooltip: "蓐收力量的本源核心，可用于合成金行法宝"
+
+GouMangSprout:
+  DisplayName: 句芒之芽
+  Tooltip: "木之祖巫的生命萌芽，蕴含着生生不息的力量"
+
+GouMangCore:
+  DisplayName: 句芒之核
+  Tooltip: "句芒力量的本源核心，可用于合成木行法宝"
+
+ShouJiangSeal:
+  DisplayName: 守将之印
+  Tooltip: "遗迹守将的将印，是通往更深层封印的凭证"
+
+TianWuWind:
+  DisplayName: 天吴之风
+  Tooltip: "风之祖巫的呼啸，轻盈而不受拘束"
+
+TianWuCore:
+  DisplayName: 天吴之核
+  Tooltip: "天吴力量的本源核心，可用于合成风行法宝"
+
+YiShiMarrow:
+  DisplayName: 疫尸之髓
+  Tooltip: "疫尸系怪物的精髓，散发着腐臭的气息"
+
+AltarKey:
+  DisplayName: 祭坛之匙
+  Tooltip: "古老的祭坛钥匙，用于解锁封印祭坛"
+
+QiangLiangThunder:
+  DisplayName: 强良之雷
+  Tooltip: "雷之祖巫的怒雷，震耳欲聋"
+
+QiangLiangCore:
+  DisplayName: 强良之核
+  Tooltip: "强良力量的本源核心，与翕兹之核合成雷音之印"
+
+XiZiLightning:
+  DisplayName: 翕兹之电
+  Tooltip: "电之祖巫的弧光，精准而致命"
+
+XiZiCore:
+  DisplayName: 翕兹之核
+  Tooltip: "翕兹力量的本源核心，与强良之核合成雷音之印"
+
+SheBiShiPlague:
+  DisplayName: 奢比尸之疫
+  Tooltip: "雨疫之祖巫的瘟染之力，所触之处皆腐坏"
+
+SheBiShiCore:
+  DisplayName: 奢比尸之核
+  Tooltip: "奢比尸力量的本源核心，可用于合成雨疫之印"
+
+ZhuRongFlame:
+  DisplayName: 祝融之炎
+  Tooltip: "火之祖巫的烈焰，永不停息"
+
+ZhuRongCore:
+  DisplayName: 祝融之核
+  Tooltip: "祝融力量的本源核心，可用于合成火炎之印"
+
+GongGongWater:
+  DisplayName: 共工之水
+  Tooltip: "水之祖巫的怒涛，可淹没一切"
+
+GongGongCore:
+  DisplayName: 共工之核
+  Tooltip: "共工力量的本源核心，可用于合成水行之印"
+
+XuanMingIce:
+  DisplayName: 玄冥之冰
+  Tooltip: "冰之祖巫的极寒，冻结万物"
+
+XuanMingCore:
+  DisplayName: 玄冥之核
+  Tooltip: "玄冥力量的本源核心，可用于合成冰霜之印"
+
+HouTuVein:
+  DisplayName: 后土之脉
+  Tooltip: "土之祖巫的地脉，承载万物的根基"
+
+HouTuCore:
+  DisplayName: 后土之核
+  Tooltip: "后土力量的本源核心，可用于合成地脉之印"
+
+SealBreakKeyShard:
+  DisplayName: 破封之钥碎片
+  Tooltip: "破封之钥的碎片，集齐五个可合成完整的钥匙"
+
+QingLongScale:
+  DisplayName: 青龙之鳞
+  Tooltip: "东方圣兽青龙的鳞片，蕴含着木行之力"
+
+BaiHuFang:
+  DisplayName: 白虎之牙
+  Tooltip: "西方圣兽白虎的利齿，蕴含着金行之力"
+
+ZhuQueFeather:
+  DisplayName: 朱雀之羽
+  Tooltip: "南方圣兽朱雀的羽毛，蕴含着火行之力"
+
+XuanWuShell:
+  DisplayName: 玄武之甲
+  Tooltip: "北方圣兽玄武的甲壳，蕴含着水行之力"
+
+RiftDust:
+  DisplayName: 裂隙之尘
+  Tooltip: "封印裂隙中飘散的粉尘，是空间撕裂的残留"
+
+ZhuJiuYinTime:
+  DisplayName: 烛九阴之时
+  Tooltip: "时间之祖巫的时沙，每一粒都是一个瞬间"
+
+ZhuJiuYinCore:
+  DisplayName: 烛九阴之核
+  Tooltip: "烛九阴力量的本源核心，可用于合成时序之印"
+
+DiJiangSpace:
+  DisplayName: 帝江之空
+  Tooltip: "空间之祖巫的虚无，无界无垠"
+
+DiJiangCore:
+  DisplayName: 帝江之核
+  Tooltip: "帝江力量的本源核心，可用于合成空裂之印"
+
+XingTianBlood:
+  DisplayName: 刑天之血
+  Tooltip: "战神刑天的热血，即便断首亦不冷却"
+
+XingTianCore:
+  DisplayName: 刑天之核
+  Tooltip: "刑天力量的本源核心，与万象之核合成归墟之印"
+
+GuixuDust:
+  DisplayName: 归墟之尘
+  Tooltip: "万象归墟的终末之尘，一切归于虚无的残响"
+
+WanXiangCore:
+  DisplayName: 万象之核
+  Tooltip: "万象归墟的本源核心，与刑天之核合成归墟之印"
+
+# ====== 矿石 ======
+
+XuanJinOre:
+  DisplayName: 玄金矿
+  Tooltip: "蕴含金系祖巫之力的矿石，质地坚硬无比"
+
+GuMuCrystal:
+  DisplayName: 古木晶
+  Tooltip: "蕴含木系祖巫之力的结晶，散发着生机"
+
+FengMingStone:
+  DisplayName: 风鸣石
+  Tooltip: "被风之祖巫之力浸染的石头，敲击时会发出风啸"
+
+LeiMingCrystal:
+  DisplayName: 雷鸣晶
+  Tooltip: "被雷/电祖巫之力浸染的结晶，表面跳动着电弧"
+
+YiFuOre:
+  DisplayName: 疫腐矿
+  Tooltip: "被雨疫之力腐化的矿石，散发着不祥的气息"
+
+RongHeOre:
+  DisplayName: 熔核矿
+  Tooltip: "在祝融烈焰中熔炼而成的矿石，永不冷却"
+
+CangChaoStone:
+  DisplayName: 沧潮石
+  Tooltip: "被共工怒涛冲刷的石头，表面有着潮汐的纹理"
+
+ShuangJingOre:
+  DisplayName: 霜晶矿
+  Tooltip: "在玄冥极寒中凝结的矿石，触之刺骨"
+
+DiMaiCrystal:
+  DisplayName: 地脉晶
+  Tooltip: "从后土地脉深处开采的结晶，沉稳厚重"
+
+HunDunOre:
+  DisplayName: 混沌矿
+  Tooltip: "封印崩坏后出现的矿石，蕴含着混沌无序的力量"
+
+ShiXuCrystal:
+  DisplayName: 时序晶
+  Tooltip: "在时间错位区域凝结的晶体，折射着不同的时间线"
+
+# ====== 合金/进阶材料 ======
+
+XuanJinBar:
+  DisplayName: 玄金锭
+  Tooltip: "玄金矿熔炼而成的金属锭"
+
+GuMuBar:
+  DisplayName: 古木锭
+  Tooltip: "古木晶熔炼而成的晶化锭"
+
+FengMingBar:
+  DisplayName: 风鸣锭
+  Tooltip: "风鸣石熔炼而成的轻质金属锭"
+
+LeiMingBar:
+  DisplayName: 雷鸣锭
+  Tooltip: "雷鸣晶熔炼而成的导电金属锭"
+
+YiFuBar:
+  DisplayName: 疫腐锭
+  Tooltip: "疫腐矿熔炼而成的合金锭"
+
+RongHeBar:
+  DisplayName: 熔核锭
+  Tooltip: "熔核矿熔炼而成的耐热金属锭"
+
+CangChaoBar:
+  DisplayName: 沧潮锭
+  Tooltip: "沧潮石熔炼而成的深海金属锭"
+
+ShuangJingBar:
+  DisplayName: 霜晶锭
+  Tooltip: "霜晶矿熔炼而成的极寒金属锭"
+
+DiMaiBar:
+  DisplayName: 地脉锭
+  Tooltip: "地脉晶熔炼而成的厚重金属锭"
+
+HunDunBar:
+  DisplayName: 混沌锭
+  Tooltip: "混沌矿熔炼而成的不稳定金属锭"
+
+ShiXuBar:
+  DisplayName: 时序锭
+  Tooltip: "时序晶熔炼而成的时间合金锭"
+
+ShouJiangAlloy:
+  DisplayName: 守将合金
+  Tooltip: "以守将之印加固的复合合金，肉前最高强度"
+
+# ====== 装备（肉前） ======
+
+XuanJinSword:
+  DisplayName: 玄金剑
+  Tooltip: "以玄金和蓐收之金铸造的利剑。击中时有概率附加碎甲效果"
+
+XuanJinBow:
+  DisplayName: 玄金弓
+  Tooltip: "玄金弓身搭配金系弓弦，箭矢可穿透一个目标"
+
+XuanJinStaff:
+  DisplayName: 玄金法杖
+  Tooltip: "以玄金锻造的法杖，发射金系能量球，命中后溅射"
+
+XuanJinHelmet:
+  DisplayName: 玄金头盔
+
+XuanJinChestplate:
+  DisplayName: 玄金胸甲
+
+XuanJinGreaves:
+  DisplayName: 玄金护胫
+
+GuMuSword:
+  DisplayName: 古木剑
+  Tooltip: "以古木晶和句芒之芽铸造的剑。击中时回复微量生命"
+
+GuMuBow:
+  DisplayName: 古木弓
+  Tooltip: "古木弓身，箭矢命中时有概率发射藤蔓弹定身目标"
+
+GuMuStaff:
+  DisplayName: 古木法杖
+  Tooltip: "古木法杖，召唤持续毒雾区域造成伤害"
+
+GuMuHeadgear:
+  DisplayName: 古木头冠
+
+GuMuChestplate:
+  DisplayName: 古木胸甲
+
+GuMuLeggings:
+  DisplayName: 古木护腿
+
+ShouJiangBlade:
+  DisplayName: 守将战刃
+  Tooltip: "遗迹守将的战刃。对封印类敌怪造成双倍伤害"
+
+# ====== 法宝组件 ======
+
+GoldElementSeal:
+  DisplayName: 金行之印
+  Tooltip: "金行法宝的合成核心"
+
+WoodElementSeal:
+  DisplayName: 木行之印
+  Tooltip: "木行法宝的合成核心"
+
+WindElementSeal:
+  DisplayName: 风行之印
+  Tooltip: "风行法宝的合成核心"
+
+ThunderElementSeal:
+  DisplayName: 雷音之印
+  Tooltip: "雷音法宝的合成核心，由强良与翕兹之核合成"
+
+PlagueElementSeal:
+  DisplayName: 雨疫之印
+  Tooltip: "雨疫法宝的合成核心"
+
+FireElementSeal:
+  DisplayName: 火炎之印
+  Tooltip: "火行法宝的合成核心"
+
+WaterElementSeal:
+  DisplayName: 水行之印
+  Tooltip: "水行法宝的合成核心"
+
+IceElementSeal:
+  DisplayName: 冰霜之印
+  Tooltip: "冰霜法宝的合成核心"
+
+EarthElementSeal:
+  DisplayName: 地脉之印
+  Tooltip: "地脉法宝的合成核心"
+
+SixiangElementSeal:
+  DisplayName: 四象之印
+  Tooltip: "四象法宝的合成核心，集齐四方圣兽之力"
+
+TimeElementSeal:
+  DisplayName: 时序之印
+  Tooltip: "时序法宝的合成核心，凝聚时间之力"
+
+SpaceElementSeal:
+  DisplayName: 空裂之印
+  Tooltip: "空间法宝的合成核心，撕裂空间之力"
+
+GuixuElementSeal:
+  DisplayName: 归墟之印
+  Tooltip: "归墟法宝的合成核心，由刑天之核与万象之核合成"
+
+# ====== 法宝 ======
+
+GoldEdgeAmulet:
+  DisplayName: 金锋护符
+  Tooltip: "攻击命中时概率触发金锋，下次攻击伤害大幅提升"
+
+WoodSpiritOrb:
+  DisplayName: 木灵珠
+  Tooltip: "召唤藤蔓牢笼禁锢敌人。冷却45秒"
+
+# ====== 专属武器/饰品 ======
+
+BiBoFang:
+  DisplayName: 碧波之牙
+  Tooltip: "九头虫的利齿锻造的链球，多段攻击。水下伤害提升50%"
+
+NineHeadAmulet:
+  DisplayName: 九首之鳞
+  Tooltip: "受到攻击时概率反弹水流弹"
+
+CangLongHorn:
+  DisplayName: 苍龙之角
+  Tooltip: "青龙之力凝聚的长矛，蓄力突刺可穿透多个目标"
+
+HuXiao:
+  DisplayName: 虎啸
+  Tooltip: "白虎之力凝聚的弓，每次射击附带自动追踪的虎魂弹"
+
+LiHuoFeather:
+  DisplayName: 离火之羽
+  Tooltip: "朱雀的羽毛。生命值低于30%时周身持续火焰光环"
+
+XuanJiaShell:
+  DisplayName: 玄甲之壳
+  Tooltip: "玄武的甲壳。冲刺时在前方生成防护屏障，格挡一次伤害"
+
+XingTianAxe:
+  DisplayName: 刑天战斧
+  Tooltip: "刑天战斧，极慢速超高伤害，对没有防御的敌人造成额外50%伤害"
+
+DuanShouProof:
+  DisplayName: 断首之证
+  Tooltip: "刑天不屈意志的证明。免疫即死，生命值低于5%时获得3秒无敌"
+
+# ====== 强化石 ======
+
+BasicEnhanceStone:
+  DisplayName: 初级强化石
+  Tooltip: "用于强化肉前装备。+5为上限"
+
+MediumEnhanceStone:
+  DisplayName: 中级强化石
+  Tooltip: "用于强化肉后装备。+8为上限"
+
+AdvancedEnhanceStone:
+  DisplayName: 高级强化石
+  Tooltip: "用于强化月后装备。+10为上限"
+
+UltimateEnhanceStone:
+  DisplayName: 终级强化石
+  Tooltip: "用于强化终局装备。+12为上限"
+
+# ====== 事件召唤物 ======
+
+CorpseTideSummon:
+  DisplayName: 尸潮召唤符
+  Tooltip: "使用后开启尸潮蔓延事件"
+
+ElementalStormSummon:
+  DisplayName: 元素风暴召唤符
+  Tooltip: "使用后开启元素风暴事件"
+
+SealFissureSummon:
+  DisplayName: 封印裂隙召唤符
+  Tooltip: "使用后开启封印裂隙事件。首次完成推进剧情"
+
+TimeAbyssSummon:
+  DisplayName: 时渊回溯召唤符
+  Tooltip: "使用后开启时渊回溯事件"
+
+GuixuTideSummon:
+  DisplayName: 归墟魔潮召唤符
+  Tooltip: "使用后开启归墟魔潮事件。首次完成推进剧情"
+
+# ====== 事件材料 ======
+
+RottenCloth:
+  DisplayName: 腐化之布
+  Tooltip: "疫尸将军身上掉落的腐布，用于制作事件装备"
+
+ElementCore:
+  DisplayName: 元素核心
+  Tooltip: "元素领主的能量核心"
+
+ElementDust:
+  DisplayName: 元素之尘
+  Tooltip: "元素领主被击败后散落的粉尘"
+
+TimeSand:
+  DisplayName: 时序之沙
+  Tooltip: "时之残像消散后留下的时沙"
+
+# ====== 时装/装饰 ======
+
+RelicPrologueMask:
+  DisplayName: 遗迹引子面具
+
+RushouMask:
+  DisplayName: 蓐收面具
+
+RushouTrophy:
+  DisplayName: 蓐收纪念章
+
+GouMangMask:
+  DisplayName: 句芒面具
+
+GouMangTrophy:
+  DisplayName: 句芒纪念章
+
+ShouJiangMask:
+  DisplayName: 守将面具
+
+ShouJiangTrophy:
+  DisplayName: 守将纪念章
+
+WanXiangMask:
+  DisplayName: 万象归墟面具
+
+WanXiangTrophy:
+  DisplayName: 万象归墟纪念章
+

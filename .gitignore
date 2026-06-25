@@ -1,0 +1,17 @@
+# Build artifacts
+bin/
+obj/
+*.tmod
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# Test environment
+.tml-test/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

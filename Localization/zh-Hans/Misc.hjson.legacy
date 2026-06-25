@@ -1,0 +1,159 @@
+﻿# 杂项本地化：系统消息、UI文本、技能名、事件提示
+
+# ====== 封印核心交互消息 ======
+
+SealCoreBreak:
+  Text: "封印核心碎裂了！一股被压抑的力量正在苏醒……"
+
+SealCoreNeedPickaxe:
+  Text: "这把镐无法破坏封印核心。需要更强的镐力。"
+
+SealBrokenFirst:
+  Text: "第一个封印已被破坏。古老的力量开始流动。"
+
+# ====== Boss 召唤/击败消息 ======
+
+PrologueBossSpawn:
+  Text: "封印的守卫从核心碎片中浮现！"
+
+PrologueBossDefeat:
+  Text: "封印守卫崩解为碎片，封印残片散落一地。"
+
+RushouSpawn:
+  Text: "金之祖巫·蓐收从玄金光辉中现身！"
+
+RushouDefeat:
+  Text: "蓐收的金色光芒消散了。"
+
+GouMangSpawn:
+  Text: "木之祖巫·句芒从古木的根系中苏醒！"
+
+GouMangDefeat:
+  Text: "句芒的生机之芽枯萎了。"
+
+ShouJiangSpawn:
+  Text: "遗迹守将从封印深处走出，守护着最后的门扉。"
+
+ShouJiangDefeat:
+  Text: "守将的印信落入你的手中，通往更深层的道路已开。"
+
+# ====== 封印崩坏消息 ======
+
+SealCollapseTrigger:
+  Text: "破封之钥插入封印核心。整个世界剧烈震动——封印崩坏了！"
+
+SealCollapseWorld:
+  Text: "封印崩坏：新地形在世界各处浮现，虚空开始侵蚀现实。"
+
+# ====== 事件消息 ======
+
+CorpseTideStart:
+  Text: "尸潮从瘟疫荒冢中涌出！"
+
+CorpseTideEnd:
+  Text: "尸潮被击退了。"
+
+ElementalStormStart:
+  Text: "元素风暴席卷大地！"
+
+ElementalStormEnd:
+  Text: "元素风暴平息了。"
+
+SealFissureStart:
+  Text: "封印裂隙在世界各处裂开，古代封印物开始逃逸！"
+
+SealFissureEnd:
+  Text: "封印裂隙暂时闭合。"
+
+TimeAbyssStart:
+  Text: "时间开始错乱——过去的祖巫残影重现！"
+
+TimeAbyssEnd:
+  Text: "时间流恢复稳定。"
+
+GuixuTideStart:
+  Text: "归墟魔潮降临！虚空生物从世界的裂缝中大举入侵！"
+
+GuixuTideEnd:
+  Text: "归墟魔潮退去，但归墟的边缘更近了。"
+
+# ====== 技能名称 ======
+
+SkillGoldDash:
+  Name: 金锋突刺
+  Description: "向前冲刺并斩击路径上的敌人"
+
+SkillGoldBody:
+  Name: 金身
+  Description: "受击时概率触发金光护盾"
+
+SkillWindStep:
+  Name: 风之步
+  Description: "短距离闪现"
+
+SkillSealSense:
+  Name: 封印感知
+  Description: "探测附近一定范围内的封印结构"
+
+SkillPlagueResist:
+  Name: 疫病抗性
+  Description: "中毒持续时间减半"
+
+SkillFireBurst:
+  Name: 火炎爆
+  Description: "在目标位置引发火焰爆炸"
+
+# ====== 法宝描述（主动技能效果补全） ======
+
+WindWingDesc:
+  Description: "短距离冲刺并获得1秒无敌帧。冷却30秒"
+
+ThunderBellDesc:
+  Description: "大范围雷击，造成群体伤害并短暂麻痹。冷却60秒"
+
+WaterMirrorDesc:
+  Description: "反射下一次受到的弹幕伤害。冷却25秒"
+
+EarthHeartDesc:
+  Description: "在地面放置一个持续12秒的回复区域。冷却90秒"
+
+SixiangWheelDesc:
+  Description: "四象之力循环切换：青龙加速/白虎加攻/朱雀灼烧光环/玄武减伤。冷却10秒"
+
+TimeHourglassDesc:
+  Description: "自身以外所有弹幕和敌怪减速50%，持续4秒。冷却120秒"
+
+SpaceEyeDesc:
+  Description: "在目标位置撕裂空间，5秒后爆炸造成巨额伤害。冷却90秒"
+
+GuixuSealDesc:
+  Description: "万象归墟之力：生命值低于15%时自动触发，5秒内伤害+100%且无敌。每场战斗限1次"
+
+# ====== 盔甲套装奖励 ======
+
+XuanJinSetBonus:
+  Text: "攻击命中时5%概率触发金锋，下次攻击伤害+30%"
+
+GuMuSetBonus:
+  Text: "每15秒自动回复5点生命（脱战则5秒一次）"
+
+# ====== UI 文本 ======
+
+TreasureSlot:
+  Text: "法宝"
+
+SkillSlot:
+  Text: "技能"
+
+EnhanceButton:
+  Text: "强化"
+
+EnhanceMaxLevel:
+  Text: "已达到最大强化等级"
+
+SealBreakKeyName:
+  Text: "破封之钥"
+
+SealBreakKeyTooltip:
+  Text: "在封印核心处使用，触发封印崩坏。警告：世界将发生不可逆的变化。"
+

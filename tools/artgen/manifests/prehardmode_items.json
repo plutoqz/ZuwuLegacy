@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "name": "prehardmode-items",
+  "variants": 3,
+  "outputRoot": "Assets/Source/Concepts/llm-pixels/prehardmode-items",
+  "palette": [
+    { "name": "old_gold", "rgb": [200, 160, 40], "use": "金系材料、玄金装备主色" },
+    { "name": "pale_gold", "rgb": [240, 210, 90], "use": "金系高光、发光符文" },
+    { "name": "dark_gold", "rgb": [120, 90, 20], "use": "金系阴影" },
+    { "name": "jade_green", "rgb": [80, 160, 50], "use": "木系材料、古木装备主色" },
+    { "name": "pale_green", "rgb": [140, 220, 100], "use": "木系高光、毒液发光" },
+    { "name": "dark_green", "rgb": [30, 70, 20], "use": "木系阴影" },
+    { "name": "brick_red", "rgb": [160, 50, 35], "use": "封印残片、朱砂符文" },
+    { "name": "stone_gray", "rgb": [90, 80, 75], "use": "矿石母岩、守将金属" },
+    { "name": "dark_iron", "rgb": [50, 45, 50], "use": "深色金属、武器刃口" },
+    { "name": "bone_white", "rgb": [220, 210, 190], "use": "高光、核心发光" },
+    { "name": "deep_black", "rgb": [15, 12, 15], "use": "最深阴影、轮廓" },
+    { "name": "cinnabar", "rgb": [210, 55, 35], "use": "朱砂色、封印发光" }
+  ],
+  "assets": [
+    {
+      "id": "RushouGold",
+      "displayName": "蓐收之金",
+      "width": 16, "height": 16, "background": "transparent",
+      "targetPath": "Content/Items/RushouGold.png",
+      "paletteFocus": ["0", "1", "2", "9"],
+      "design": "暗金碎片；不规则多边形，旧金主色+淡金高光+深金阴影；Terraria材料图标尺寸"
+    },
+    {
+      "id": "RushouCore",
+      "displayName": "蓐收之核",
+      "width": 20, "height": 20, "background": "transparent",
+      "targetPath": "Content/Items/RushouCore.png",
+      "paletteFocus": ["0", "1", "7", "9"],
+      "design": "金色核心球体；旧金外圈+骨白发光中心+朱砂符文微光；祖巫精华质感"
+    },
+    {
+      "id": "GouMangSprout",
+      "displayName": "句芒之芽",
+      "width": 16, "height": 16, "background": "transparent",
+      "targetPath": "Content/Items/GouMangSprout.png",
+      "paletteFocus": ["3", "4", "5", "9"],
+      "design": "翠绿嫩芽；翡翠绿主色+淡绿高光+深绿阴影；形状像弯曲的新芽"
+    },
+    {
+      "id": "GouMangCore",
+      "displayName": "句芒之核",
+      "width": 20, "height": 20, "background": "transparent",
+      "targetPath": "Content/Items/GouMangCore.png",
+      "paletteFocus": ["3", "4", "5", "9"],
+      "design": "绿色核心球体；翡翠外圈+淡绿发光中心+藤蔓纹理；祖巫精华质感"
+    },
+    {
+      "id": "ShouJiangSeal",
+      "displayName": "守将之印",
+      "width": 18, "height": 18, "background": "transparent",
+      "targetPath": "Content/Items/ShouJiangSeal.png",
+      "paletteFocus": ["6", "7", "8", "10"],
+      "design": "石质印章；砖红底色+石灰色边框+中央朱砂符文印记；方形印章形状"
+    },
+    {
+      "id": "ShouJiangBlade",
+      "displayName": "守将战刃",
+      "width": 34, "height": 34, "background": "transparent",
+      "targetPath": "Content/Items/ShouJiangBlade.png",
+      "paletteFocus": ["7", "8", "0", "9"],
+      "design": "长柄战刃；石灰色长柄+暗铁刃口+旧金护手；唐风长兵器轮廓"
+    },
+    {
+      "id": "XuanJinOre_Tile",
+      "displayName": "玄金矿石",
+      "width": 16, "height": 16, "background": "transparent",
+      "targetPath": "Content/Tiles/XuanJinOre.png",
+      "paletteFocus": ["0", "1", "7", "2"],
+      "design": "矿石方块；石灰色母岩中嵌旧金矿脉；Terraria矿石风格"
+    },
+    {
+      "id": "XuanJinBar",
+      "displayName": "玄金锭",
+      "width": 20, "height": 16, "background": "transparent",
+      "targetPath": "Content/Items/XuanJinBar.png",
+      "paletteFocus": ["0", "1", "2", "9"],
+      "design": "金属锭；旧金主色+淡金高光+深金阴影；横长方形锭块"
+    },
+    {
+      "id": "GuMuCrystal_Tile",
+      "displayName": "古木晶矿石",
+      "width": 16, "height": 16, "background": "transparent",
+      "targetPath": "Content/Tiles/GuMuCrystal.png",
+      "paletteFocus": ["3", "4", "7", "5"],
+      "design": "晶簇方块；石灰色母岩中嵌翡翠绿晶簇；Terraria矿石风格"
+    },
+    {
+      "id": "GuMuBar",
+      "displayName": "古木锭",
+      "width": 20, "height": 16, "background": "transparent",
+      "targetPath": "Content/Items/GuMuBar.png",
+      "paletteFocus": ["3", "4", "5", "9"],
+      "design": "晶化锭；翡翠绿主色+淡绿高光+深绿阴影；横长方形晶锭"
+    },
+    {
+      "id": "XuanJinSword",
+      "displayName": "玄金剑",
+      "width": 34, "height": 34, "background": "transparent",
+      "targetPath": "Content/Items/XuanJinSword.png",
+      "paletteFocus": ["0", "1", "8", "9"],
+      "design": "唐风宽剑；旧金剑身+暗铁剑柄+淡金刃纹；宽厚沉稳的战士武器"
+    },
+    {
+      "id": "XuanJinBow",
+      "displayName": "玄金弓",
+      "width": 28, "height": 52, "background": "transparent",
+      "targetPath": "Content/Items/XuanJinBow.png",
+      "paletteFocus": ["0", "1", "8", "2"],
+      "design": "唐风长弓；旧金弓臂+暗铁握把+淡金弦纹；竖长形弓"
+    },
+    {
+      "id": "XuanJinStaff",
+      "displayName": "玄金法杖",
+      "width": 28, "height": 34, "background": "transparent",
+      "targetPath": "Content/Items/XuanJinStaff.png",
+      "paletteFocus": ["0", "1", "9", "11"],
+      "design": "唐风法杖；暗铁杖身+旧金杖头+朱砂符文发光；杖顶有金色能量球"
+    },
+    {
+      "id": "GuMuSword",
+      "displayName": "古木剑",
+      "width": 34, "height": 34, "background": "transparent",
+      "targetPath": "Content/Items/GuMuSword.png",
+      "paletteFocus": ["3", "4", "8", "9"],
+      "design": "藤木宽剑；翡翠绿剑身+暗铁剑柄+淡绿藤纹；自然生长的剑形"
+    },
+    {
+      "id": "GuMuBow",
+      "displayName": "古木弓",
+      "width": 28, "height": 52, "background": "transparent",
+      "targetPath": "Content/Items/GuMuBow.png",
+      "paletteFocus": ["3", "4", "8", "5"],
+      "design": "藤木长弓；翡翠绿弓臂+暗铁握把+淡绿弦纹；竖长形弓"
+    },
+    {
+      "id": "GuMuStaff",
+      "displayName": "古木法杖",
+      "width": 28, "height": 34, "background": "transparent",
+      "targetPath": "Content/Items/GuMuStaff.png",
+      "paletteFocus": ["3", "4", "9", "5"],
+      "design": "藤木法杖；暗铁杖身+翡翠杖头+淡绿能量球；杖顶有毒雾环绕"
+    }
+  ]
+}
